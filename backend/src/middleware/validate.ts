@@ -1,11 +1,6 @@
 import { Request, Response, NextFunction } from "express";
 import { AnyZodObject, ZodError } from "zod";
 
-/**
- * Middleware factory: validates a request's body/params/query
- * against a given Zod schema. On failure, returns a 400 with a
- * clear error message.
- */
 export function validate(schema: AnyZodObject) {
   return (req: Request, res: Response, next: NextFunction) => {
     try {
@@ -15,7 +10,6 @@ export function validate(schema: AnyZodObject) {
         query: req.query,
       });
 
-      // Write back the validated (and possibly coerced, e.g. string -> number) values
       req.body = parsed.body ?? req.body;
       req.params = (parsed.params as any) ?? req.params;
       if (parsed.query) {

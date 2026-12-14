@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import type { CartItem } from "../types/cart";
+import type { CartItem } from "../pages/cart";
 import { Price } from "../../../components/ui/display/Price/Price";
 import { QuantitySelector } from "../../../components/ui/forms/QuantitySelector/QuantitySelector";
 import { IconButton } from "../../../components/ui/buttons/IconButton/IconButton";

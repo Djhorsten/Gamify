@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 import type { ReactNode } from "react";
-import type { CartItem } from "../types/cart";
+import type { CartItem } from "../pages/cart";
 import type { Product } from "../../products/types/product";
 
 const CART_STORAGE_KEY = "webshop.cart";
